@@ -79,9 +79,8 @@ export default function App() {
     <div className="app">
       <header className="app-header">
         <h1>
-          <span className="logo-n">N</span>itorize
+          <span className="logo-n">N</span>itorizer
         </h1>
-        <p className="subtitle">Duotone · Vertical Halftone · Poster Effect</p>
       </header>
 
       <main className="main">
